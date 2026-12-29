@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-triage-tool"
+version = "0.1.0"
+description = "Automated server log triage and incident summary tool with multi-format parsers, deterministic rules, and IsolationForest anomaly scoring."
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
